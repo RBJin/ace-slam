@@ -1,0 +1,13 @@
+inherit_from: tum.yaml
+data:
+  input_folder: /mnt/Datasets/tumrgbd/rgbd_dataset_freiburg3_long_office_household
+  output: outputs/tumrgbd/freiburg3_office/v0
+camera:
+  H: 480
+  W: 640
+  fx: 535.4
+  fy: 539.2
+  cx: 320.1
+  cy: 247.6
+  crop_edge: 8
+  crop_size: [384, 512]

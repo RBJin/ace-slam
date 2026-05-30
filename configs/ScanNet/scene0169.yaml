@@ -1,0 +1,11 @@
+inherit_from: scannet.yaml
+data:
+  input_folder: /mnt/Datasets/scannet/scene0169_00
+  output: outputs/scannet/scene0169_00/aceslam
+camera:
+  fx: 574.540771
+  fy: 577.58374
+  cx: 322.522827
+  cy: 238.558853
+# scr_map:
+#   mean_global_coordinate: [-0.393603, -0.486116, 1.358441]

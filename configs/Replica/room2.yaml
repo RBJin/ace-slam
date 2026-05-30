@@ -1,0 +1,4 @@
+inherit_from: replica.yaml
+data:
+  input_folder: /mnt/Datasets/replica/room2
+  output: outputs/room2/aceslam

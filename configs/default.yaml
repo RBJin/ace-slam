@@ -1,0 +1,65 @@
+scale: 1
+seed: 1
+dataset: replica
+frame_rate_hz: 30.0
+
+scr_map:
+  encoder_path: /mnt/Workspace/acezero/ace_encoder_pretrained.pt
+  device: "cuda:0"
+  type: trimlp
+  half_precision: true
+  batch_size: 8192
+  mapping_batches: 5
+  bootstrap_batches: 200
+  feature_noise_std: 0.01
+  learning_rate: 0.01
+  weight_decay: 0.01
+  cuda_graph: true
+  cuda_graph_warmup: 3
+  hidden_dim: 256
+  hidden_layers: 3
+  trimlp_grid_resolution: [6, 6, 3]
+  trimlp_grid_bounds_m: [8.0, 8.0, 8.0]
+  mean_global_coordinate: [0.0, 0.0, 0.0]
+
+tracking:
+  inlier_threshold_m: 0.1
+  tracking_failure_threshold: 0
+  ransac_backend: kabsch_cuda # options: torch, kabsch_cuda
+  ransac_hypothesis_backend: kabsch_cuda # options: torch, kabsch_cuda
+  ransac_hypotheses: 500
+  ransac_kabsch_cuda_sweeps: 8
+  ransac_kabsch_cuda_area_eps: 1.0e-10
+  ransac_score_chunk: 500
+  track_samples: 8192
+
+keyframing:
+  window_frames: 30
+  newest_keyframes: 5
+  old_keyframes: 25
+  min_insert_interval_sec: 1.0
+  quality_min_insert_interval_sec: 0.5
+  insertion_inlier_threshold: 0.2
+  feature_sampling_beta: 1.0
+
+features:
+  min_depth_m: 0.1
+  queue_size: 2
+  cpu_queue_size: 4
+  cuda_stream: true
+  cuda_stream_priority: low
+
+data:
+  output: outputs/aceslam
+  fast_preprocess: true
+  parallel_image_read: true
+
+camera:
+  H: 680
+  W: 1200
+  fx: 600.0
+  fy: 600.0
+  cx: 599.5
+  cy: 339.5
+  png_depth_scale: 6553.5
+  crop_edge: 0

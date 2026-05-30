@@ -1,0 +1,5 @@
+inherit_from: euroc.yaml
+data:
+  input_folder: /mnt/Workspace/oscode/Fast-FoundationStereo/output/euroc_V1_01_easy_depth
+  euroc_mav_folder: /mnt/Datasets/euroc/V1_01_easy/mav0
+  output: outputs/euroc/V1_01_easy/aceslam

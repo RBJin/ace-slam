@@ -1,0 +1,28 @@
+inherit_from: ../default.yaml
+dataset: euroc
+frame_rate_hz: 20.0
+data:
+  frame_rate: 20.0
+  frames_dir: data
+  groundtruth_dir: state_groundtruth_estimate0
+  color_file: left_rect.png
+  depth_file: depth_mm.png
+  pose_max_dt_ns: 10000000
+  relative_to_first_pose: true
+  apply_rectification_to_pose: true
+  rectification_alpha: 0.0
+features:
+  max_depth_m: 8.0
+tracking:
+  min_pose_inliers: 50
+  max_pose_jump_translation_m: 0.5
+  max_pose_jump_rotation_deg: 20.0
+camera:
+  H: 480
+  W: 752
+  fx: 436.2345886230469
+  fy: 436.2345886230469
+  cx: 364.44122314453125
+  cy: 256.95166015625
+  png_depth_scale: 1000.0
+  crop_edge: 0
