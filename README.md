@@ -223,7 +223,7 @@ Each run writes the following files to the output directory:
 
 The following tables summarize the Replica and TUM-RGBD results currently present under `outputs/aceslam`. The metric is `final_keyframe_ate_rmse` from each run's `metrics.json`, matching the paper evaluation based on the final-map-relocated keyframe trajectory. Values are ATE RMSE in meters; lower is better.
 
-Detailed result files and visualization figures are available in this Google Drive folder: [ACE-SLAM results and visualizations](https://drive.google.com/drive/folders/1ACE-SLAM-RESULTS-VISUALIZATIONS-PLACEHOLDER).
+Detailed result files and visualization figures are available in this Google Drive folder: [ACE-SLAM results and visualizations](https://drive.google.com/drive/folders/1KJkLPoCQrsfFKfTvzAIFMNbwGwKeFnoU?usp=sharing).
 
 `Run 0/1/2` correspond to the `0/1/2` run directories for each scene. `Mean` is the average of the three runs. `Paper ACE-SLAM` is the original ACE-SLAM (ours) result reported in `aceslam_paper/sec/4_experiments.tex`.
 
